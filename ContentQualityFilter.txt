@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! Title: コンテンツクオリティフィルタ（一部SNS、不適切サイトをブロックするフィルタ）
-! Last modified: 2026/11/12 14:11 JST
+! Title: コンテンツクオリティフィルタ（一部SNS、ゴシップサイトをブロックするフィルタ）
+! Last modified: 2026/11/12 14:18 JST
 ! License: CC0 (Public Domain)
 
 ||x.com^
