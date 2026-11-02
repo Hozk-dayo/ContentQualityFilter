@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
-! Title: コンテンツクオリティフィルタ（サイトを重くする要素、広告ブロックが適用されないサイト、不適切サイトをブロックするフィルタ）
-! Last modified: 2025/8/13 14:09 JST
+! Title: コンテンツクオリティフィルタ（一部SNS、不適切サイトをブロックするフィルタ）
+! Last modified: 2026/11/12 14:11 JST
 ! License: CC0 (Public Domain)
 
 ||x.com^
@@ -8,6 +8,9 @@
 ||togetter.com^
 ||posfie.com^
 ||twilog.togetter.com^
+||facebook.com^
+||threads.net^
+||reddit.com^
 ||discord.com^
 ||search.yahoo.co.jp/realtime^
 ||b.hatena.ne.jp^
@@ -79,14 +82,3 @@
 ||blog.livedoor.com/plugins/sports/topic_id_1.js^
 ||cdn.jwplayer.com^
 ||schema.org/VideoObject^
-
-! zh.moegirl.org.cn
-! 萌娘百科 - 不要な要素を非表示にするフィルタ
-zh.moegirl.org.cn##.header, .moe-skin-header, .footer, #footer-info-copyright
-zh.moegirl.org.cn##.moe-skin-sidebar, .sidebar
-zh.moegirl.org.cn##.site-notice, #moeskin-sitenotice, #topNotice, #topNotice-pinnedAnnouncement
-zh.moegirl.org.cn##.moe-skin-footer, #footer-moegirl, .footer-info
-zh.moegirl.org.cn##.social-links, .social-icons, .bilibili, .weibo
-zh.moegirl.org.cn##.navbox, .mw-collapsible
-zh.moegirl.org.cn##.advertisement, .ad-container, .ad-slot
-zh.moegirl.org.cn##.moe-skin-searchbar, .search-bar
