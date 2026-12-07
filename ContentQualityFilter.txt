@@ -1,10 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: コンテンツクオリティフィルタ（一部SNS、ゴシップサイトをブロックするフィルタ）
-! Last modified: 2026/11/12 14:18 JST
+! Last modified: 2026/12/07 11:01 JST
 ! License: CC0 (Public Domain)
 
 ||x.com^
 ||twitter.com^
+||platform.twitter.com^
 ||togetter.com^
 ||posfie.com^
 ||twilog.togetter.com^
@@ -14,9 +15,15 @@
 ||discord.com^
 ||search.yahoo.co.jp/realtime^
 ||b.hatena.ne.jp^
+||news.livedoor.com^
 ||news.yahoo.co.jp^
 ||www.j-cast.com^
+||www.cyzowoman.com^
+||detail.chiebukuro.yahoo.co.jp^
 ||game8.jp^
+||girlschannel.net^
+||suki-kira.com^
+||animikii-ana.com^
 ||yaraon-blog.com^
 ||blog.esuteru.com^
 ||jin115.com^
@@ -80,5 +87,3 @@
 ||gree.jp^
 ||blog.livedoor.com/plugins/news/topics.js^
 ||blog.livedoor.com/plugins/sports/topic_id_1.js^
-||cdn.jwplayer.com^
-||schema.org/VideoObject^
